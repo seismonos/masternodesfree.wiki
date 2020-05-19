@@ -3,6 +3,6 @@ POOLING ROI
 
 Rev. 19/05/2020
 
-Software de monitoreo y seguimiento (Monitoring & Tracking)
+Desarrollo de pool de masternodos
 
 By MasternodesFree
