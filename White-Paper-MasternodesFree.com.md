@@ -50,25 +50,33 @@ que podemos adoptar como un empleo secundario o principal.
 No se necesitan conocimientos previos de niguna area. Solo debes ser mayor de 21 años, disponer de una computadora
 o laptop con internet y ya puedes comenzar a ser minero de masternodos proof of stake.
 
-
-
-
-
-
+La plataforma utilizada para la capacitación es Zoom y es impartida por un instructor experimentado en sistemas, en forma online y personalizada.
 
 
 >> WEBINARIO GRATIS
 
+MasternodesFree brinda en forma "gratuita" el programa inicial de administración de masternodos. Este programa
+es dictado en forma online via plataforma zoom, por un instructor experimentado en sistemas.
+
+Los grupos de los webinarios son reducidos, hasta 7 integrantes en simultaneo.
+
+Inscribite en el webinario y recibiras por email las opciones de fechas y horarios.
+
 
 >> SERVICIOS DE CONSULTORIA
 
+Todos los servicios de consultoria de MasternodesFree estan solamente disponibles para nuestros usuarios y clientes.
 
+El alcance de estos servicios de consultoria son:
 
++ DEVELOPMENT  
+- Servidores Virtuales Masternodes <instalación + configuración> - Linux Ubuntu cliente + servidor <operación + programación> - MasternodesConf <programación avanzada> - Wallet IQ + Wallet X <instalación + configuración avanzada> 
 
++ ANALITICA 
+- Análisis técnico <AT> y fundamental <AF> de Masternodes POS. -  Masternodes Select ROI & RISK
 
-
-
-
++ MONITOR 24/7
+- Seguimiento Status Portfolio. -  Gestor de incidentes. - Bóveda <Wallet local y Sistema>. - Servidores y VPS. -      Alertas <Uso de 2 app para smartphone> 
 
 
 
