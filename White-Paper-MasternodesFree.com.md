@@ -72,22 +72,24 @@ El alcance de estos servicios de consultoria son:
 + DEVELOPMENT  
 - Servidores Virtuales Masternodes <instalación + configuración> - Linux Ubuntu cliente + servidor <operación + programación> - MasternodesConf <programación avanzada> - Wallet IQ + Wallet X <instalación + configuración avanzada> 
 
-+ ANALITICA 
++ ANALYTIC
 - Análisis técnico <AT> y fundamental <AF> de Masternodes POS. -  Masternodes Select ROI & RISK
 
 + MONITOR 24/7
 - Seguimiento Status Portfolio. -  Gestor de incidentes. - Bóveda <Wallet local y Sistema>. - Servidores y VPS. -      Alertas <Uso de 2 app para smartphone> 
 
++ MANAGEMENT
+- Local <desde bóveda> - Alta, baja y modificaciones de masternodes POS. - Descargas y configuraciones de wallet y software necesario para la función. - Operación completa de wallet. - Backups.
+- Remota - Gestion integral Servidores y VPS. - Mesa de ayuda POS. - Alta en comunidad de soporte online de Crypto POS <Telegram+Whatsapp+Discord> - Reclamos y aplicación de soluciones.
+
++ EXCHANGE 
+- Operación avanzada . - Operación en exchanges principales y sencundarias. - Exchanges Instántaneos.
+
++ SEGURIDAD 
+- Certificados SSL <Instalación y configuración>. - Cifrado de Wallet y VPS. - Backup Cloud Boveda. 
 
 
-
-
-
-
-
-
-
->> 
+>> www.masternodesfree.com
 
 
 
